@@ -32,17 +32,17 @@ input[type="email"],
 input[type="password"] {
     width: 100%;
     padding: 10px;
-    margin-bottom: 15px;
-    border: 1px solid #ccc;
-    border-radius: 5px;
+    margin-bottom: 5px;
+    border: 1px solid hsl(234, 34%, 55%);
+    border-radius: 0px;
     box-sizing: border-box;
 }
 
 button {
     width: 100%;
     padding: 10px;
-    background: #4CAF50;
-    color: white;
+    background: #8bb48c;
+    color: rgb(211, 142, 142);
     border: none;
     border-radius: 5px;
     cursor: pointer;
