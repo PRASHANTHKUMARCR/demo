@@ -42,7 +42,7 @@ button {
     width: 100%;
     padding: 10px;
     background: #8bb48c;
-    color: rgb(36, 73, 141);
+    color: rgb(141, 36, 71);
     border: none;
     border-radius: 5px;
     cursor: pointer;
@@ -50,5 +50,5 @@ button {
 }
 
 button:hover {
-    background: #2c492e;
+    background: #5c885f;
 }
